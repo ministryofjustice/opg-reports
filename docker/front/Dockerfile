@@ -1,5 +1,5 @@
 # setup base docker image building the application
-FROM golang:1.26.10-alpine@sha256:a2012b4a1d1f9f7e9f44e0d39b805a901e856b1dd80b4e6ee4338db547050308 AS build
+FROM golang:1.27.5-alpine@sha256:8a75a689dd0c842764e6df05ff6d8a06fd2c2824f3668352f747bef28e6b39fa AS build
 COPY --link go.sum go.mod /app/
 COPY --link report /app/report
 COPY --link builds/templates /gobin/app/templates/
