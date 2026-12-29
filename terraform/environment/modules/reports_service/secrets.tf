@@ -3,7 +3,7 @@ locals {
 }
 
 module "secrets_manager_kms" {
-  source         = "git@github.com:ministryofjustice/opg-terraform-aws-kms-key.git?ref=v1.1.0"
+  source         = "git@github.com:ministryofjustice/opg-terraform-aws-kms-key.git?ref=v1.1.1"
   alias          = "/opg-reports/${var.environment_name}/secrets-manager-kms-key"
   description    = "Encryption keys for OPG Report ${var.environment_name} Secrets"
   primary_region = "eu-west-1"
