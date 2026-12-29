@@ -35,7 +35,8 @@ COPY --from=build /etc/passwd /etc/passwd
 COPY --from=build /etc/group /etc/group
 
 # Patch Vulnerabilities
-RUN apk upgrade --no-cache zlib
+RUN apk update && apk add --upgrade \
+    "busybox==1.37.0-r34"
 
 # app
 COPY --from=build /gobin/ /gobin
